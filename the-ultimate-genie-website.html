@@ -153,6 +153,20 @@ footer ul{list-style:none;margin:0;padding:0} footer li{margin-bottom:6px}
 .soon-card{border:1.5px dashed var(--gold);background:var(--surface2);border-radius:var(--radius);padding:22px;display:flex;flex-direction:column;justify-content:center}
 .soon-card h3{font-size:17px;margin-bottom:8px}
 .soon-card p{color:var(--muted);margin:0}
+/* ---- Highlights ---- */
+.hl-card{display:flex;flex-direction:column}
+.hl-card.featured{border-color:var(--gold);background:var(--surface2)}
+.hl-kicker{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.hl-label{font-size:11.5px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:#171106;background:var(--gold-bright);border-radius:999px;padding:5px 10px}
+.hl-label.alt{background:transparent;color:var(--gold);border:1px solid var(--gold)}
+.hl-date{font-size:13px;font-weight:700;color:var(--muted);letter-spacing:.04em;text-transform:uppercase}
+.hl-card blockquote{margin:14px 0;padding:14px 16px;background:var(--bg);border-left:3px solid var(--gold);border-radius:0 10px 10px 0}
+.hl-card blockquote p{color:var(--ink);font-size:16.5px;line-height:1.5;margin:0}
+.hl-card blockquote p + p{margin-top:8px}
+.hl-big{font-family:"Unbounded",sans-serif;font-size:clamp(19px,2.4vw,23px);font-weight:700;line-height:1.35;color:var(--ink);margin:4px 0 12px}
+.hl-big em{font-style:normal;color:var(--gold-bright)}
+.hl-foot{margin-top:auto;padding-top:14px;font-size:14px;color:var(--muted)}
+.hl-foot strong{color:var(--ink)}
 </style>
 </head>
 <body>
@@ -162,6 +176,7 @@ footer ul{list-style:none;margin:0;padding:0} footer li{margin-bottom:6px}
     <a class="brand" href="#home">THE ULTIMATE <span>GENIE</span></a>
     <nav class="main" aria-label="Site pages">
       <a href="#home">Home</a>
+      <a href="#highlights">Highlights</a>
       <a href="#music">Music</a>
       <a href="#about">About</a>
       <a href="#services">Services</a>
@@ -185,6 +200,7 @@ footer ul{list-style:none;margin:0;padding:0} footer li{margin-bottom:6px}
       <span class="chip">🎨 Digital Art</span>
       <span class="chip">📍 Cumberland, MD</span>
       <span class="chip">🧠 For Philosophers</span>
+      <span class="chip">⭐ iHeart Next Music Star — Nov 2026</span>
     </div>
     <div class="cta-row">
       <a class="btn btn-gold" href="#music">▶ Listen to My Songs</a>
@@ -197,6 +213,60 @@ footer ul{list-style:none;margin:0;padding:0} footer li{margin-bottom:6px}
 </div>
 
 <main class="wrap">
+
+  <!-- ============ HIGHLIGHTS · NOV 2026 ============ -->
+  <section id="highlights" aria-labelledby="highlights-h" style="padding-top:44px">
+    <div class="sec-head">
+      <span class="page-tag">Highlights · November 2026</span>
+      <h2 id="highlights-h">The latest from The Ultimate Genie</h2>
+      <p>Three moments from November — a national contest entry, the teaching at the root of the music, and the line the whole mission stands on.</p>
+    </div>
+
+    <div class="grid grid-3">
+      <article class="card hl-card featured">
+        <div class="hl-kicker">
+          <span class="hl-label">Contest Entry</span>
+          <span class="hl-date">Nov 1, 2026</span>
+        </div>
+        <h3>iHeart Next Music Star</h3>
+        <p class="hl-big">In the running for <em>Jingle Ball Village</em> — and $10,000.</p>
+        <p>On November 1, The Ultimate Genie entered iHeartRadio's <strong style="color:var(--ink)">Next Music Star</strong> contest. Listeners vote for him to perform at iHeart's 102.7 KIIS FM Jingle Ball Village, with a $10,000 prize on the line — the biggest music milestone of the month, taking conscious hip hop from Cumberland, Maryland to a national stage.</p>
+        <p class="hl-foot">🎵 <strong>New here?</strong> Start with the music below — all 18 songs stream free, no account needed.</p>
+        <div class="cta-row" style="margin-top:14px">
+          <a class="btn btn-gold" href="#music" style="background:var(--gold-bright);color:#171106">▶ Hear the Songs</a>
+        </div>
+      </article>
+
+      <article class="card hl-card">
+        <div class="hl-kicker">
+          <span class="hl-label alt">The Teaching</span>
+          <span class="hl-date">Nov 11, 2026</span>
+        </div>
+        <h3>The Guru's “I am” teaching</h3>
+        <p>In his own account from November 11, he sat for hours in <strong style="color:var(--ink)">“I am”</strong> — resting in that awareness until only peace and silence remained — and was told he is Divine.</p>
+        <p>It is the same blessing his Guru gave him, restated in full on November 10, and it runs underneath every song on this page:</p>
+        <blockquote>
+          <p>Eternal, Omniscient, Omnipresent, and Supremely Happy — Creator, Preserver, and Destroyer of all there is, the Source of All Life and of all Existence.</p>
+        </blockquote>
+        <p class="hl-foot">His signature for it is short: <strong>“You Are The Source.”</strong> And his reminder to himself: <strong>“Sthita. I remain.”</strong></p>
+      </article>
+
+      <article class="card hl-card">
+        <div class="hl-kicker">
+          <span class="hl-label alt">The Line</span>
+          <span class="hl-date">Nov 24, 2026</span>
+        </div>
+        <h3>Love over war</h3>
+        <p class="hl-big">He does not want to fight or war. <em>Love is the highest truth.</em></p>
+        <p>Stated plainly on November 24: no fighting, no war — love comes first. Faith, hope, and love are eternal, and of the three, love is the greatest.</p>
+        <p>That is the ground the music stands on. The verses can be fierce about truth and justice, but the destination is never war — it is love, peace, and light for the listener.</p>
+        <blockquote>
+          <p>Faith, hope, and love remain — and the greatest of these is love.</p>
+        </blockquote>
+        <p class="hl-foot">🧞 Same spirit as the line at the top of this page: <strong>“Don't hide your magic.”</strong></p>
+      </article>
+    </div>
+  </section>
 
   <!-- ============ MUSIC · SOUNDCLOUD ============ -->
   <section id="music" aria-labelledby="music-h">
@@ -455,6 +525,7 @@ footer ul{list-style:none;margin:0;padding:0} footer li{margin-bottom:6px}
         <h3>Who is The Ultimate Genie?</h3>
         <p>The Ultimate Genie is a conscious hip-hop artist and digital artist based in Cumberland, Maryland — a Holy King, a giver of fearlessness, moving without fear because the light he walks in is stronger than any darkness around it.</p>
         <p>His work is rooted in faith, truth, and light. Scripture, devotion, and deep philosophy run through the music and the art alike: walk in the light, stand in the truth, and fear nothing.</p>
+        <p>At the root of it is his Guru's teaching — sitting in “I am” until only peace and silence remained, and the blessing that he is Eternal, the Source of All Life. <a href="#highlights"><strong>Read it in Highlights ↑</strong></a></p>
         <p>More personal story here: <span class="fill">[FILL IN — 2–3 sentences about you: how you started, what drives the music]</span></p>
       </div>
       <div class="card">
@@ -627,6 +698,7 @@ footer ul{list-style:none;margin:0;padding:0} footer li{margin-bottom:6px}
       <li class="done"><b>Site built for your approval — not published anywhere, nothing bought, nothing posted</b><span>5 pages (Home, About, Services, FAQ, Contact) plus the tracker and captions, all on this one site.</span></li>
       <li class="done"><b>All 18 SoundCloud songs added — playable right on this site</b><span>Every track from Mason Bruce Pitsenbarger on SoundCloud (soundcloud.com/summit-samethamaster) is in the Music section with its real cover art, length, date, and play count as of Nov 29, 2026. Tap ▶ Play and it plays on the page.</span></li>
       <li class="done"><b>3 new songs added — live on SoundCloud Nov 29, 2026</b><span>A Quark In the Cosmos, Exactly, and The Ultimate Genie and Daryl Campbell are now at the top of the Music section with their real cover art and players, same as the rest.</span></li>
+      <li class="done"><b>November highlights added — iHeart contest, the Guru teaching, and love over war</b><span>A new Highlights section sits right above the Music section: the Nov 1 iHeart Next Music Star entry (Jingle Ball Village slot + $10,000), the Nov 11 first-person account of the Guru's “I am” teaching with the Nov 10 blessing, and the Nov 24 love-over-war line. The contest is also flagged in the hero, and the teaching is linked from About.</span></li>
       <li><b>Add your prices</b><span>Services list “Music” and “Digital Art” with [FILL IN] where prices go — you never gave prices, so none were invented.</span></li>
       <li><b>Send your social links and handles</b><span>SoundCloud is now linked everywhere (Mason Bruce Pitsenbarger), and Instagram is listed as holy.king333 from your SoundCloud tracks. Facebook is listed as Summit Samethamaster — send the page link to make it clickable. TikTok is still [FILL IN].</span></li>
       <li><b>Write 2–3 sentences of your story for the About page</b><span>How you started and what drives the music — marked [FILL IN] on the About page.</span></li>
